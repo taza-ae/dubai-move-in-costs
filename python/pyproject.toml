@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dubai-move-in-costs"
+version = "1.0.0"
+description = "What a tenant pays before getting the keys to a rented home in Dubai: each payment with its official source, what comes back and when."
+readme = "README.md"
+license = {text = "MIT (code); CC BY 4.0 (data)"}
+authors = [{name = "Taza", email = "info@taza.ae"}]
+requires-python = ">=3.8"
+keywords = ["dubai", "rent", "tenancy", "ejari", "dewa", "security-deposit", "move-in", "uae", "open-data"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business :: Financial"]
+
+[project.urls]
+Homepage = "https://taza.ae/"
+Source = "https://github.com/taza-ae/dubai-move-in-costs"
+
+[tool.setuptools]
+packages = ["dubai_move_in_costs"]
+
+[tool.setuptools.package-data]
+dubai_move_in_costs = ["data.json"]

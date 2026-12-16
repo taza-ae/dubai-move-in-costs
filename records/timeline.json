@@ -1,0 +1,96 @@
+{
+  "about": "The order of steps from agreeing a lease to getting a deposit back. 'day' is typical, not a legal deadline, except where 'rule' cites a source. The order of sign → Ejari → DEWA is set by the systems: Ejari needs the signed contract, and DEWA opens the account only after Ejari. The Arabic text was written by us and has not yet been read by a native speaker.",
+  "steps": [
+    {
+      "id": "agree", "day": "Day 0", "day_ar": "اليوم 0",
+      "en": "Agree the rent, number of cheques, deposit and commission in writing. If a holding deposit is asked, get a receipt saying whether it counts towards the deposit or the rent.",
+      "ar": "اتفق كتابةً على الإيجار وعدد الشيكات والتأمين والعمولة. إذا طُلب مبلغ حجز، فاحصل على إيصال يوضح هل يُحتسب من التأمين أو من الإيجار.",
+      "items": [], "rule": null, "sources": []
+    },
+    {
+      "id": "sign", "day": "Day 1", "day_ar": "اليوم 1",
+      "en": "Sign the Unified Tenancy Contract. Hand over the rent cheques (the first is usually dated the start day), the security deposit and the broker's commission plus VAT. Bring passport, residence visa and Emirates ID.",
+      "ar": "وقّع عقد الإيجار الموحد. سلّم شيكات الإيجار (الأول عادةً بتاريخ بداية العقد) والتأمين وعمولة الوسيط مع ضريبة القيمة المضافة. أحضر جواز السفر وتأشيرة الإقامة والهوية الإماراتية.",
+      "items": ["rent.first_cheque", "deposit.security", "agency.commission"],
+      "rule": "u.ae lists passport, residence visa, Emirates ID and post-dated cheques",
+      "sources": ["uae_leasing"]
+    },
+    {
+      "id": "ejari", "day": "Day 1 to 2", "day_ar": "اليوم 1 إلى 2",
+      "en": "Register the contract in Ejari (Dubai REST app, DLD website or a trustee centre: about 25 minutes there). Keep the certificate: DEWA, gas, internet and the building all ask for it.",
+      "ar": "سجّل العقد في نظام إيجاري (تطبيق دبي ريست أو موقع دائرة الأراضي والأملاك أو أحد مراكز أمناء الخدمات العقارية، نحو 25 دقيقة). احتفظ بالشهادة، فهي مطلوبة لهيئة كهرباء ومياه دبي والغاز والإنترنت وإدارة المبنى.",
+      "items": ["ejari.registration"],
+      "rule": "Ejari is needed to connect electricity, water, gas and telecoms",
+      "sources": ["dld_ejari", "uae_leasing"]
+    },
+    {
+      "id": "dewa", "day": "Day 1 to 3", "day_ar": "اليوم 1 إلى 3",
+      "en": "DEWA emails and texts the new account number and the deposit to pay. Pay the deposit and activation charges; power and water come on within 15 working hours (Monday to Saturday, 7:00 to 20:00).",
+      "ar": "ترسل هيئة كهرباء ومياه دبي رقم الحساب الجديد ومبلغ التأمين بالبريد الإلكتروني والرسائل النصية. ادفع التأمين ورسوم التفعيل، ويتم التوصيل خلال 15 ساعة عمل (من الاثنين إلى السبت، من 7:00 إلى 20:00).",
+      "items": ["dewa.security_deposit", "dewa.activation"],
+      "rule": "DEWA opens the account after Ejari; supply within 15 working hours of payment",
+      "sources": ["dewa_move_in"]
+    },
+    {
+      "id": "utilities", "day": "Day 2 to 7", "day_ar": "اليوم 2 إلى 7",
+      "en": "Open the district cooling account if the building has one, the gas account if there is piped gas, and book internet installation. Ask each for its deposit, connection charge and whether the deposit comes back.",
+      "ar": "افتح حساب التبريد المركزي إن وُجد، وحساب الغاز إن كان الغاز موصولاً بالأنابيب، واحجز تركيب الإنترنت. اسأل كل جهة عن التأمين ورسوم التوصيل وهل يُسترد التأمين.",
+      "items": ["cooling.account", "gas.account", "internet.setup"],
+      "rule": "district cooling charges must be approved by the Supreme Council of Energy",
+      "sources": ["ecr6_2021", "uae_leasing"]
+    },
+    {
+      "id": "permit", "day": "Day 2 to 7", "day_ar": "اليوم 2 إلى 7",
+      "en": "Ask the building or community management for a move-in permit and a lift or time slot; ask whether a damage deposit is taken and how it is returned.",
+      "ar": "اطلب من إدارة المبنى أو المجمع تصريح الانتقال وموعداً للمصعد، واسأل هل يُؤخذ تأمين عن الأضرار وكيف يُسترد.",
+      "items": ["building.move_in_permit"],
+      "rule": null, "sources": []
+    },
+    {
+      "id": "keys", "day": "Move-in day", "day_ar": "يوم الانتقال",
+      "en": "Collect the keys and access cards. Photograph every room, meter readings and existing damage, and send the pictures to the landlord or broker: they are your evidence for the deposit.",
+      "ar": "استلم المفاتيح وبطاقات الدخول. صوّر كل غرفة وقراءات العدادات وأي أضرار قائمة، وأرسل الصور إلى المالك أو الوسيط، فهي دليلك لاسترداد التأمين.",
+      "items": [], "rule": "the home must be returned in the condition received, except ordinary wear and tear (Law 26/2007 art. 21)",
+      "sources": ["law26_2007"]
+    },
+    {
+      "id": "first_bill", "day": "About month 1", "day_ar": "نحو الشهر الأول",
+      "en": "The first DEWA bill includes one twelfth of the housing fee (5% of the yearly rent), and every bill after it does too.",
+      "ar": "تتضمن أول فاتورة من هيئة كهرباء ومياه دبي جزءاً من اثني عشر من رسوم السكن (5% من الإيجار السنوي)، وكذلك كل فاتورة بعدها.",
+      "items": ["dm.housing_fee"],
+      "rule": "housing fee 5% of the yearly rent, added to the monthly bills",
+      "sources": ["uae_leasing"]
+    },
+    {
+      "id": "notice", "day": "90 days before the end", "day_ar": "قبل نهاية العقد بـ 90 يوماً",
+      "en": "Last day for either side to give notice of any change to the terms, including the rent, unless the contract says otherwise. A rent rise is capped by Decree 43/2013.",
+      "ar": "آخر موعد لأي طرف للإخطار بتغيير شروط العقد، ومنها الإيجار، ما لم ينص العقد على غير ذلك. زيادة الإيجار محدودة بالمرسوم رقم 43 لسنة 2013.",
+      "items": ["renewal.notice_and_cap"],
+      "rule": "Law 26/2007 art. 14 as amended by Law 33/2008",
+      "sources": ["law33_2008", "decree43_2013"]
+    },
+    {
+      "id": "renew", "day": "End of year one", "day_ar": "نهاية السنة الأولى",
+      "en": "Renew the Ejari registration and hand over the new cheques. The security and DEWA deposits usually stay where they are.",
+      "ar": "جدّد تسجيل إيجاري وسلّم الشيكات الجديدة. يبقى تأمين المالك وتأمين الهيئة عادةً كما هما.",
+      "items": ["ejari.renewal"],
+      "rule": null, "sources": ["dld_ejari"]
+    },
+    {
+      "id": "move_out", "day": "Leaving", "day_ar": "عند المغادرة",
+      "en": "Request DEWA move-out and choose how the deposit is refunded; pay the final bill and keep the clearance certificate. Close cooling and gas accounts the same way. Hand back keys and cards and ask the landlord for the deposit.",
+      "ar": "اطلب من الهيئة إيقاف الخدمة واختر طريقة استرداد التأمين، وادفع الفاتورة النهائية واحتفظ بشهادة براءة الذمة. أغلق حسابات التبريد والغاز بالطريقة نفسها. سلّم المفاتيح والبطاقات واطلب من المالك إعادة التأمين.",
+      "items": ["dewa.move_out_fee"],
+      "rule": "the landlord refunds the deposit or what remains of it at the end of the lease (Law 26/2007 art. 20)",
+      "sources": ["dewa_move_out", "law26_2007"]
+    },
+    {
+      "id": "dispute", "day": "If the deposit is not returned", "day_ar": "إذا لم يُعَد التأمين",
+      "en": "File a money claim at the Rental Disputes Center: 3.5% of the amount, at least AED 500, plus AED 120 in other fees online. Half the court fee comes back if the case settles in conciliation.",
+      "ar": "قدّم مطالبة مالية لدى مركز فض المنازعات الإيجارية: 3.5% من المبلغ وبحد أدنى 500 درهم، إضافة إلى 120 درهماً رسوماً أخرى عبر الإنترنت. يُردّ نصف الرسم إذا انتهت القضية بالصلح.",
+      "items": ["rdc.money_claim_fee"],
+      "rule": "RDC fee schedule",
+      "sources": ["rdc_amicable"]
+    }
+  ]
+}

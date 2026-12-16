@@ -1,0 +1,15 @@
+{
+  "name": "dubai-move-in-costs",
+  "version": "1.0.0",
+  "description": "What a tenant pays before getting the keys to a rented home in Dubai: each payment with its official source, what comes back and when.",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": "./js/index.js",
+  "files": ["js/index.js", "js/data.js", "README.md", "LICENSE.md", "NOTICE"],
+  "scripts": {"test": "node js/test.mjs"},
+  "keywords": ["dubai", "rent", "tenancy", "ejari", "dewa", "security-deposit", "move-in", "uae", "open-data"],
+  "author": "Taza <info@taza.ae> (https://taza.ae)",
+  "license": "MIT",
+  "homepage": "https://taza.ae/",
+  "repository": {"type": "git", "url": "git+https://github.com/taza-ae/dubai-move-in-costs.git"}
+}

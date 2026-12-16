@@ -1,0 +1,11 @@
+{
+  "title": "Dubai move-in costs: what a tenant pays before the keys, with official sources",
+  "upload_type": "software",
+  "description": "<p>Every payment a tenant makes before getting the keys to a rented home in Dubai, each with its source, whether it is set by law, an official fee or a custom, whether it comes back and how; a day-by-day timeline, the second-year cost, the cost of recovering a deposit, a calculator and a printable checklist in English and Arabic, with Python and JavaScript libraries that share one test suite.</p><p>Credit: Source: Taza (https://taza.ae), dubai-move-in-costs. Records and documentation CC BY 4.0; code MIT. Information, not legal or financial advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "creators": [{"name": "Taza"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["Dubai", "UAE", "renting", "tenancy", "security deposit", "Ejari", "DEWA", "agency commission", "housing fee", "move-in costs", "open data"],
+  "related_identifiers": [{"identifier": "https://taza.ae/", "relation": "isSupplementTo", "resource_type": "other"}]
+}

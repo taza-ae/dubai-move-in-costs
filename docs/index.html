@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai move-in costs calculator · Taza</title>
+<meta name="description" content="What a tenant pays before getting the keys to a rented home in Dubai: rent paid ahead, money that comes back, money that is gone. Each figure with its official source. By Taza, taza.ae.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-move-in-costs/">
+<style>
+:root{--ink:#0f2742;--sub:#4a6178;--bg:#f6f8fa;--card:#fff;--line:#dbe3ea;--rent:#2f6db5;--back:#1f9e86;--gone:#d0643b;--accent:#0b4a68;--chip:#e9f4f1}
+@media (prefers-color-scheme:dark){:root{--ink:#e8eef4;--sub:#a3b4c4;--bg:#0d1b2a;--card:#132639;--line:#24384d;--rent:#6aa5e8;--back:#4fc8ad;--gone:#ec8a62;--accent:#7fd6c2;--chip:#17323d}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header a{color:var(--accent);font-weight:700;text-decoration:none}
+h1{font-size:1.6rem;line-height:1.2;margin:.6rem 0 .3rem}.lead{color:var(--sub);margin:0 0 1rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.inputs{align-self:start}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+label{display:block;font-size:.9rem;color:var(--sub);margin:.6rem 0 .2rem}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}.seg button{flex:1;padding:8px;border:0;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}.seg button.on{background:var(--accent);color:var(--card);font-weight:700}
+details{margin-top:.8rem}summary{cursor:pointer;color:var(--accent);font-weight:600}
+.big{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin:.2rem 0}
+.bar{display:flex;height:22px;border-radius:7px;overflow:hidden;margin:.5rem 0}.bar i{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.92rem}.legend b{display:inline-block;width:11px;height:11px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:.6rem}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}td.n,th.n{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:99px;background:var(--chip);color:var(--sub);margin-inline-start:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:.6rem}.two div{background:var(--bg);border-radius:10px;padding:10px}.two strong{display:block;font-size:1.25rem}
+.muted{color:var(--sub);font-size:.88rem}
+.btn{display:inline-block;padding:9px 14px;border-radius:9px;border:0;background:var(--accent);color:var(--card);font:inherit;font-weight:700;cursor:pointer}
+ol.check{padding-inline-start:1.2rem}ol.check li{margin:.45rem 0}ol.check ul{margin:.2rem 0;padding-inline-start:1rem;color:var(--sub)}
+footer{margin-top:24px;color:var(--sub);font-size:.88rem}footer a{color:var(--accent)}
+@media print{header nav,.inputs,.noprint{display:none!important}.grid{display:block}.card{border:0;padding:0}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://taza.ae/" aria-label="taza.ae">taza.ae</a>
+  <nav class="seg" style="width:auto"><button id="l-en" class="on" type="button">English</button><button id="l-ar" type="button">العربية</button></nav>
+</header>
+<h1 data-t="h1">What you pay before the keys to a rented home in Dubai</h1>
+<p class="lead" data-t="lead">Rent paid ahead, money that comes back, money that is gone. Each figure comes from an official page or, for customs, a dated press source.</p>
+<div class="grid">
+  <form class="card inputs" id="f" onsubmit="return false">
+    <label for="rent" data-t="rent">Yearly rent, AED</label><input id="rent" type="number" inputmode="numeric" min="1" step="500" value="85000">
+    <div class="row">
+      <div><label data-t="home">Home</label><div class="seg" id="home"><button type="button" data-v="flat" class="on" data-t="flat">Flat</button><button type="button" data-v="villa" data-t="villa">Villa</button></div></div>
+      <div><label data-t="furn">Furnished</label><div class="seg" id="furn"><button type="button" data-v="0" class="on" data-t="no">No</button><button type="button" data-v="1" data-t="yes">Yes</button></div></div>
+    </div>
+    <div class="row">
+      <div><label for="cheques" data-t="cheques">Rent cheques</label><select id="cheques"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>6</option><option>12</option></select></div>
+      <div><label data-t="broker">Through a broker</label><div class="seg" id="broker"><button type="button" data-v="1" class="on" data-t="yes">Yes</button><button type="button" data-v="0" data-t="no">No</button></div></div>
+    </div>
+    <details><summary data-t="more">Your contract's figures and extras</summary>
+      <div class="row"><div><label for="dep" data-t="dep">Deposit, % of rent</label><input id="dep" type="number" step="0.5" min="0" placeholder="5 / 10"></div>
+      <div><label for="com" data-t="com">Commission, % of rent</label><input id="com" type="number" step="0.5" min="0" value="5"></div></div>
+      <div class="row"><div><label for="ejari" data-t="ejari">Ejari</label><select id="ejari"><option value="online" data-t="online">Online</option><option value="trustee_centre" data-t="centre">Trustee centre</option></select></div>
+      <div><label for="meter" data-t="meter">DEWA meter</label><select id="meter"><option value="small" data-t="small">Small</option><option value="large" data-t="large">Large</option></select></div></div>
+      <div class="row"><div><label for="cooling_deposit" data-t="cd">Cooling deposit</label><input id="cooling_deposit" type="number" min="0" value="0"></div><div><label for="cooling_connection" data-t="cc">Cooling connection</label><input id="cooling_connection" type="number" min="0" value="0"></div></div>
+      <div class="row"><div><label for="gas_deposit" data-t="gd">Gas deposit</label><input id="gas_deposit" type="number" min="0" value="0"></div><div><label for="gas_connection" data-t="gc">Gas connection</label><input id="gas_connection" type="number" min="0" value="0"></div></div>
+      <div class="row"><div><label for="internet_setup" data-t="it">Internet installation</label><input id="internet_setup" type="number" min="0" value="0"></div><div><label for="permit_deposit" data-t="pd">Move-in permit deposit</label><input id="permit_deposit" type="number" min="0" value="0"></div></div>
+      <div class="row"><div><label for="permit_fee" data-t="pf">Move-in permit fee</label><input id="permit_fee" type="number" min="0" value="0"></div><div><label for="inc" data-t="inc">Year-two rent change, %</label><input id="inc" type="number" step="1" value="0"></div></div>
+      <p class="muted" data-t="extrasnote">Cooling, gas, internet and permits are set by companies and buildings, so they start at zero: enter what you are quoted.</p>
+    </details>
+  </form>
+  <section class="card" id="out" aria-live="polite"></section>
+</div>
+<section class="card" style="margin-top:16px">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0;font-size:1.2rem" data-t="cl">Checklist, step by step</h2><button class="btn noprint" type="button" id="print" data-t="print">Print the checklist</button></div>
+  <ol class="check" id="check"></ol>
+</section>
+<footer>
+  <p data-t="disc">Information from public sources, not legal or financial advice. The authority's own page and your contract prevail. Deposit and commission are customs and can be negotiated.</p>
+  <p>Source: <a href="https://taza.ae/">Taza (https://taza.ae)</a>, <a href="https://github.com/taza-ae/dubai-move-in-costs">dubai-move-in-costs</a> · <a href="https://github.com/taza-ae/dubai-move-in-costs/blob/main/SOURCES.md" data-t="src">All sources</a> · <a href="https://github.com/taza-ae/dubai-rent-cheques" data-t="cheq">Cheque schedules</a></p>
+</footer>
+</div>
+<script type="module">
+import { moveInCosts, TIMELINE } from './index.js';
+const T = {
+  en: {},
+  ar: {h1:'ما تدفعه قبل استلام مفاتيح منزل مستأجر في دبي',lead:'إيجار مدفوع مقدماً، ومال يعود إليك، ومال لا يعود. كل رقم من صفحة رسمية، أو من مصدر صحفي مؤرخ إذا كان عُرفاً.',rent:'الإيجار السنوي بالدرهم',home:'المنزل',flat:'شقة',villa:'فيلا',furn:'مفروش',no:'لا',yes:'نعم',cheques:'عدد شيكات الإيجار',broker:'عن طريق وسيط',more:'أرقام عقدك والمصاريف الإضافية',dep:'التأمين، % من الإيجار',com:'العمولة، % من الإيجار',ejari:'إيجاري',online:'عبر الإنترنت',centre:'مركز أمناء الخدمات',meter:'عداد الهيئة',small:'صغير',large:'كبير',cd:'تأمين التبريد',cc:'توصيل التبريد',gd:'تأمين الغاز',gc:'توصيل الغاز',it:'تركيب الإنترنت',pd:'تأمين تصريح الانتقال',pf:'رسوم تصريح الانتقال',inc:'تغير الإيجار في السنة الثانية، %',extrasnote:'التبريد والغاز والإنترنت والتصاريح تحددها الشركات والمباني، لذا تبدأ من الصفر: أدخل ما يُعرض عليك.',cl:'قائمة التحقق خطوة بخطوة',print:'اطبع القائمة',disc:'معلومات من مصادر عامة وليست استشارة قانونية أو مالية. صفحة الجهة الرسمية وعقدك هما المرجع. التأمين والعمولة عُرف ويمكن التفاوض عليهما.',src:'كل المصادر',cheq:'جداول الشيكات'}
+};
+const W = {
+  en:{before:'Paid before the keys',rent:'Rent paid ahead',back:'Comes back later',gone:'Gone for good',item:'Payment',amt:'AED',y1:'Year one, on top of rent',y2:'Year two, on top of rent',ofrent:'of rent',mo:'When you leave',moline:(f,b)=>`DEWA charges AED ${f} to close the account, so at most AED ${b} of the deposits comes back.`,rdc:(x)=>`If the landlord keeps the deposit, a claim at the Rental Disputes Center costs at least AED ${x} online.`,hf:(x)=>`Housing fee on each DEWA bill: AED ${x}`,custom:'custom',official:'official fee',company:'company',building:'building',contract:'contract'},
+  ar:{before:'المدفوع قبل استلام المفاتيح',rent:'إيجار مدفوع مقدماً',back:'يعود لاحقاً',gone:'لا يعود',item:'الدفعة',amt:'درهم',y1:'السنة الأولى، فوق الإيجار',y2:'السنة الثانية، فوق الإيجار',ofrent:'من الإيجار',mo:'عند المغادرة',moline:(f,b)=>`تتقاضى الهيئة ${f} درهماً لإغلاق الحساب، فيعود من التأمينات ${b} درهم على الأكثر.`,rdc:(x)=>`إذا احتفظ المالك بالتأمين، تكلف المطالبة لدى مركز فض المنازعات الإيجارية ${x} درهم على الأقل عبر الإنترنت.`,hf:(x)=>`رسوم السكن في كل فاتورة: ${x} درهم`,custom:'عُرف',official:'رسم رسمي',company:'شركة',building:'المبنى',contract:'العقد'}
+};
+let lang = 'en';
+const $ = (id) => document.getElementById(id);
+const fmt = (x) => x.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const segVal = (id) => document.querySelector('#' + id + ' .on').dataset.v;
+document.querySelectorAll('.seg:not(nav)').forEach((s) => s.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; s.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); run(); }));
+document.querySelectorAll('[data-t]').forEach((el) => { T.en[el.dataset.t] = el.textContent; });
+function setLang(l) { lang = l; document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  $('l-en').classList.toggle('on', l === 'en'); $('l-ar').classList.toggle('on', l === 'ar');
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = T[l][el.dataset.t] || T.en[el.dataset.t]; }); run(); }
+$('l-en').onclick = () => setLang('en'); $('l-ar').onclick = () => setLang('ar');
+$('print').onclick = () => window.print();
+$('f').addEventListener('input', run);
+const basisWord = (b) => ({custom: W[lang].custom, official_fee: W[lang].official, company_price: W[lang].company, building_rule: W[lang].building, contract: W[lang].contract}[b] || b);
+function run() {
+  const w = W[lang], rent = +$('rent').value; if (!(rent > 0)) return;
+  const extras = {}; ['cooling_deposit','cooling_connection','gas_deposit','gas_connection','internet_setup','permit_deposit','permit_fee'].forEach((k) => { const v = +$(k).value; if (v > 0) extras[k] = v; });
+  const dep = $('dep').value === '' ? null : +$('dep').value / 100;
+  const r = moveInCosts({annual_rent: rent, home: segVal('home'), furnished: segVal('furn') === '1', cheques: +$('cheques').value,
+    broker: segVal('broker') === '1', commission_rate: +$('com').value / 100, deposit_rate: dep, ejari: $('ejari').value, meter: $('meter').value,
+    extras, renewal_increase_pct: +$('inc').value || 0});
+  const b = r.before_keys, pc = (x) => (x / b.total * 100).toFixed(1) + '%';
+  const rows = r.items.map((i) => `<tr><td>${lang === 'ar' ? i.label_ar : i.label}<span class="tag">${basisWord(i.basis)}</span></td><td class="n" style="color:var(--${i.bucket === 'returned' ? 'back' : i.bucket === 'rent' ? 'rent' : 'gone'})">${fmt(i.amount)}</td></tr>`).join('');
+  $('out').innerHTML = `<div class="muted">${w.before}, ${w.amt}</div><div class="big">${fmt(b.total)}</div>
+   <div class="bar" role="img" aria-label="${w.rent} ${fmt(b.rent)}, ${w.back} ${fmt(b.returned)}, ${w.gone} ${fmt(b.spent)}"><i style="width:${pc(b.rent)};background:var(--rent)"></i><i style="width:${pc(b.returned)};background:var(--back)"></i><i style="width:${pc(b.spent)};background:var(--gone)"></i></div>
+   <div class="legend"><span><b style="background:var(--rent)"></b>${w.rent} ${fmt(b.rent)}</span><span><b style="background:var(--back)"></b>${w.back} ${fmt(b.returned)}</span><span><b style="background:var(--gone)"></b>${w.gone} ${fmt(b.spent)}</span></div>
+   <table><thead><tr><th>${w.item}</th><th class="n">${w.amt}</th></tr></thead><tbody>${rows}</tbody></table>
+   <div class="two"><div>${w.y1}<strong>${fmt(r.year_one.extra_over_rent)}</strong><span class="muted">${r.year_one.extra_pct_of_rent}% ${w.ofrent}</span></div><div>${w.y2}<strong>${fmt(r.year_two.extra_over_rent)}</strong><span class="muted">${r.year_two.extra_pct_of_rent}% ${w.ofrent}</span></div></div>
+   <p class="muted">${w.hf(fmt(r.housing_fee_monthly))}</p>
+   <p class="muted"><strong>${w.mo}.</strong> ${w.moline(r.move_out.dewa_move_out_fee, fmt(r.move_out.back_if_nothing_deducted))} ${w.rdc(fmt(r.move_out.rdc_fee_to_claim_security_deposit))}</p>`;
+  const by = {}; r.items.forEach((i) => (by[i.step] = by[i.step] || []).push(i));
+  $('check').innerHTML = TIMELINE.steps.map((s) => `<li><strong>${lang === 'ar' ? s.day_ar : s.day}.</strong> ${lang === 'ar' ? s.ar : s.en}${(by[s.id] || []).length || s.id === 'first_bill' ? '<ul>' + (by[s.id] || []).map((i) => `<li>${lang === 'ar' ? i.label_ar : i.label}: ${fmt(i.amount)} ${w.amt}</li>`).join('') + (s.id === 'first_bill' ? `<li>${w.hf(fmt(r.housing_fee_monthly))}</li>` : '') + '</ul>' : ''}</li>`).join('');
+}
+if (new URLSearchParams(location.search).get('lang') === 'ar') setLang('ar'); else run();
+</script>
+</body>
+</html>

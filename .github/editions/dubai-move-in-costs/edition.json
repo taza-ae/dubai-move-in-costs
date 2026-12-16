@@ -1,0 +1,66 @@
+{
+  "name": "dubai-move-in-costs",
+  "github": "taza-ae/dubai-move-in-costs",
+  "doi": "",
+  "title": "Dubai Move-in Costs with Official Sources",
+  "subtitle": "What a tenant pays before the keys, what comes back and when",
+  "pretty_name": "Dubai move-in costs",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "records.csv",
+    "records/*.json",
+    "SOURCES.md",
+    "FACTS.md",
+    "GAPS.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [],
+  "hf_images": [],
+  "cover": [
+    ".github/social-preview.png",
+    ".github/social-preview.jpg",
+    "img/cover.webp"
+  ],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "renting",
+    "tenancy",
+    "security-deposit",
+    "ejari",
+    "dewa",
+    "housing",
+    "cost-of-living",
+    "open-data",
+    "tabular",
+    "arabic"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "records",
+      "data_files": "records.csv",
+      "default": true
+    }
+  ],
+  "kaggle_keywords": [
+    "real estate",
+    "housing",
+    "finance",
+    "tabular",
+    "asia",
+    "arabic"
+  ],
+  "notebook_title": "Dubai move-in costs: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-move-in-costs"
+}
