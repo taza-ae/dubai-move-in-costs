@@ -238,17 +238,18 @@ example A, against 10.64% in the first year.
 
 ## More open data from Taza
 
-- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, the rent
-  increase cap and Ejari as cited data, with a rent-increase function.
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
-  sewerage fees, Salik and parking: the monthly costs after the keys.
-- [dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques): rent cheque schedules and amounts in words,
-  English and Arabic.
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): what landlords keep after costs,
-  by area.
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae). Rents and prices for each building:
-  [taza.ae](https://taza.ae/); how our figures are sourced: [taza.ae/data-sources](https://taza.ae/data-sources/);
-  our net yields study: [taza.ae/research/dubai-net-yields-2026](https://taza.ae/research/dubai-net-yields-2026/).
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
+  by bedrooms, set against a monthly pay
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+
+On taza.ae: [rents and prices of each building](https://taza.ae/) · [how our figures are sourced](https://taza.ae/data-sources/) ·
+[our study of net yields](https://taza.ae/research/dubai-net-yields-2026/).
 
 ## Also on
 
