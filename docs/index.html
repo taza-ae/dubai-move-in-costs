@@ -108,8 +108,8 @@ function run() {
     extras, renewal_increase_pct: +$('inc').value || 0});
   const b = r.before_keys, pc = (x) => (x / b.total * 100).toFixed(1) + '%';
   const rows = r.items.map((i) => `<tr><td>${lang === 'ar' ? i.label_ar : i.label}<span class="tag">${basisWord(i.basis)}</span></td><td class="n" style="color:var(--${i.bucket === 'returned' ? 'back' : i.bucket === 'rent' ? 'rent' : 'gone'})">${fmt(i.amount)}</td></tr>`).join('');
-  $('out').innerHTML = `<div class="muted">${w.before}, ${w.amt}</div><div class="big">${fmt(b.total)}</div>
-   <div class="bar" role="img" aria-label="${w.rent} ${fmt(b.rent)}, ${w.back} ${fmt(b.returned)}, ${w.gone} ${fmt(b.spent)}"><i style="width:${pc(b.rent)};background:var(--rent)"></i><i style="width:${pc(b.returned)};background:var(--back)"></i><i style="width:${pc(b.spent)};background:var(--gone)"></i></div>
+  $('out').innerHTML = `<div class="muted">${w.before}${lang === 'ar' ? '، ' : ', '}${w.amt}</div><div class="big">${fmt(b.total)}</div>
+   <div class="bar" role="img" aria-label="${w.rent} ${fmt(b.rent)}${lang === 'ar' ? '، ' : ', '}${w.back} ${fmt(b.returned)}${lang === 'ar' ? '، ' : ', '}${w.gone} ${fmt(b.spent)}"><i style="width:${pc(b.rent)};background:var(--rent)"></i><i style="width:${pc(b.returned)};background:var(--back)"></i><i style="width:${pc(b.spent)};background:var(--gone)"></i></div>
    <div class="legend"><span><b style="background:var(--rent)"></b>${w.rent} ${fmt(b.rent)}</span><span><b style="background:var(--back)"></b>${w.back} ${fmt(b.returned)}</span><span><b style="background:var(--gone)"></b>${w.gone} ${fmt(b.spent)}</span></div>
    <table><thead><tr><th>${w.item}</th><th class="n">${w.amt}</th></tr></thead><tbody>${rows}</tbody></table>
    <div class="two"><div>${w.y1}<strong>${fmt(r.year_one.extra_over_rent)}</strong><span class="muted">${r.year_one.extra_pct_of_rent}% ${w.ofrent}</span></div><div>${w.y2}<strong>${fmt(r.year_two.extra_over_rent)}</strong><span class="muted">${r.year_two.extra_pct_of_rent}% ${w.ofrent}</span></div></div>
