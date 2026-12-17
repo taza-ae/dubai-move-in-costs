@@ -62,5 +62,12 @@
     "arabic"
   ],
   "notebook_title": "Dubai move-in costs: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-move-in-costs"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-move-in-costs",
+  "notebook_tags": [
+    "housing",
+    "finance",
+    "economics",
+    "beginner",
+    "pandas"
+  ]
 }

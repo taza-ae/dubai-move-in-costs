@@ -39,10 +39,17 @@ jobs:
         with:
           python-version: "3.12"
       - if: steps.tokens.outputs.ready == 'true'
-        run: pip install --quiet huggingface_hub kaggle nbformat
+        run: pip install --quiet "huggingface_hub==1.8.0" "kaggle==1.7.4.5" "nbformat==5.10.4" pillow
       - if: steps.tokens.outputs.ready == 'true'
         name: Build, upload and check
         run: |
           python .github/editions/sync.py "$DATASET" --src . \
             --ref "${{ github.event.release.tag_name || github.ref_name }}" \
-            --upload hf,kaggle,notebook --check
+            --upload hf,kaggle --check
+      - if: steps.tokens.outputs.ready == 'true'
+        name: Starter notebook on Kaggle
+        continue-on-error: true
+        run: |
+          python .github/editions/sync.py "$DATASET" --src . \
+            --ref "${{ github.event.release.tag_name || github.ref_name }}" \
+            --upload notebook

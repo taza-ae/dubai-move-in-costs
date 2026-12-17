@@ -1,0 +1,58 @@
+{
+ "records.csv": {
+  "description": "Every payment a tenant makes before the keys to a rented Dubai home, and in the first and second year, at move-out and in a deposit dispute: one row per record, with its source and whether it comes back.",
+  "columns": {
+   "id": "Record id, e.g. dewa.security_deposit. A fee that changed has two rows with the same id: the older one has an effective_to date",
+   "title": "What the payment is, in English",
+   "title_ar": "The same in Arabic (not yet read by a native speaker)",
+   "basis": "What sets it: law, official_fee, custom (market practice, negotiable), company_price, building_rule or contract",
+   "stage": "When it is paid: before_keys, first_year, renewal, move_out or dispute",
+   "step": "The step of the day-by-day timeline it belongs to (an id in timeline.json)",
+   "bucket": "Where the money goes: rent (rent paid ahead), returned (comes back), spent (gone) or depends (deposit back, fee not)",
+   "returned": "Whether and how much comes back, in words",
+   "negotiable": "True when the amount is a custom or a price that can be negotiated",
+   "value": "The figure as JSON text: a number, or an object with variants such as flat/villa or small/large meter",
+   "unit": "Unit of value (AED, share of the annual rent, days)",
+   "formula": "How the amount is worked out, in words",
+   "effective_from": "First day the figure applies, as known (YYYY-MM-DD)",
+   "effective_to": "Last day the figure applied; empty while in force",
+   "source_ids": "Ids of the sources in sources.json, space separated",
+   "source_urls": "Links of those sources, space separated",
+   "kind": "Strongest source: primary (law or official page), secondary (dated press article, for customs) or none",
+   "checked": "Date the sources were last read (YYYY-MM-DD)"
+  }
+ },
+ "items.json": {
+  "description": "The full records: value, formula, who pays, how and when the money comes back, notes where a source is unclear, English and Arabic titles."
+ },
+ "timeline.json": {
+  "description": "Twelve steps from agreeing a lease to getting a deposit back, in English and Arabic, each with the payments made at that step and the rule that sets the order."
+ },
+ "sources.json": {
+  "description": "Every source: publisher, link, kind, date read, archived copy and the phrases the monthly check looks for."
+ },
+ "SOURCES.md": {
+  "description": "The sources as a readable list with links and dates read."
+ },
+ "FACTS.md": {
+  "description": "Ten quotable facts, each with its period and source."
+ },
+ "GAPS.md": {
+  "description": "What no official source confirms, and how the records handle it."
+ },
+ "LICENSE.md": {
+  "description": "Licence: data and text CC BY 4.0 by Taza; laws and official pages remain their publishers'."
+ },
+ "NOTICE": {
+  "description": "Attribution notice and the release this edition was built from."
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by version."
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset."
+ },
+ "llms.txt": {
+  "description": "Short summary and file list for AI assistants, with the credit line."
+ }
+}
