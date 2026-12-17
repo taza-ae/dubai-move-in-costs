@@ -253,8 +253,8 @@ On taza.ae: [rents and prices of each building](https://taza.ae/) · [how our fi
 
 ## Also on
 
-Hugging Face and Kaggle editions are prepared in [`.github/editions/`](.github/editions/) and will be linked here when
-published.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-move-in-costs) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-move-in-costs)
 
 ## How to cite
 
@@ -263,7 +263,7 @@ published.
   author  = {{Taza}},
   title   = {Dubai move-in costs: what a tenant pays before the keys, with official sources},
   year    = {2026},
-  version = {1.0.0},
+  version = {1.0.1},
   url     = {https://github.com/taza-ae/dubai-move-in-costs},
   note    = {Source: Taza (https://taza.ae), dubai-move-in-costs}
 }

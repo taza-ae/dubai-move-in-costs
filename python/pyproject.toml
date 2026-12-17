@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dubai-move-in-costs"
-version = "1.0.0"
+version = "1.0.1"
 description = "What a tenant pays before getting the keys to a rented home in Dubai: each payment with its official source, what comes back and when."
 readme = "README.md"
 license = {text = "MIT (code); CC BY 4.0 (data)"}

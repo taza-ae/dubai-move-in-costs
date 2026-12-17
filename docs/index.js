@@ -4,7 +4,7 @@
 // Works in Node (ES module) and in the browser.
 import DATA from './data.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 export const ITEMS = DATA.items;
 export const TIMELINE = DATA.timeline;
 export const SOURCES = DATA.sources;
