@@ -4,6 +4,8 @@
 
 # Dubai move-in costs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25564692.svg)](https://doi.org/10.5281/zenodo.25564692)
+
 Every dirham a tenant pays before getting the keys to a rented home in Dubai, each with its source, whether it comes
 back, how, and when; then what the first and second years cost on top of rent. A calculator, a day-by-day checklist
 in English and Arabic, and two small libraries, Python and JavaScript, that share one test suite.
@@ -32,7 +34,7 @@ read leave out:
 4. **Year two.** With the same rent, the extra on top of rent falls from 10.64% in year one to 5.21% in year two:
    no commission, no new deposits, only the Ejari renewal and the housing fee.
 
-Written by [Taza](https://taza.ae/). Taza is a Dubai company that makes a free map of Dubai homes and publishes open
+Written by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme). Taza is a Dubai company that makes a free map of Dubai homes and publishes open
 data and tools about the city. Taza also helps people let and manage homes in Dubai; this repository treats tenants,
 landlords and brokers the same way and recommends none of them.
 
@@ -246,13 +248,14 @@ example A, against 10.64% in the first year.
   rent rises and notice side by side, each with its source
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On taza.ae: [rents and prices of each building](https://taza.ae/) · [how our figures are sourced](https://taza.ae/data-sources/) ·
-[our study of net yields](https://taza.ae/research/dubai-net-yields-2026/).
+On taza.ae: [rents and prices of each building](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme) · [how our figures are sourced](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme) ·
+[our study of net yields](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme).
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25564692) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-move-in-costs) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-move-in-costs)
 
@@ -265,6 +268,7 @@ On taza.ae: [rents and prices of each building](https://taza.ae/) · [how our fi
   year    = {2026},
   version = {1.0.1},
   url     = {https://github.com/taza-ae/dubai-move-in-costs},
+  doi     = {10.5281/zenodo.25564692},
   note    = {Source: Taza (https://taza.ae), dubai-move-in-costs}
 }
 ```

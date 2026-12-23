@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-move-in-costs"><img src="img/cover.png" alt="Dubai move-in costs: every dirham a tenant pays before the keys, with its source: what comes back, what is gone, and when. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai move-in costs
@@ -15,6 +17,7 @@ market customs.
 
 **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (calculator, Python and JavaScript libraries, shared test suite) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-move-in-costs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-move-in-costs)<!--/kaggle-->
 
 *Information from public sources, not legal or financial advice. The authority's own page, the Arabic text of a law
@@ -91,6 +94,20 @@ GitHub is MIT and is not part of this edition.
 > {{CREDIT}}
 
 Apps, websites and AI products that use this data: please show that line or a link to https://taza.ae near the result.
+
+To cite: Taza, "Dubai move-in costs: what a tenant pays before the keys, with official sources",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_move_in_costs,
+  author       = {{Taza}},
+  title        = {Dubai move-in costs: what a tenant pays before the keys, with official sources},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-move-in-costs}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-move-in-costs}
+}
+```
 
 ## For AI assistants
 
