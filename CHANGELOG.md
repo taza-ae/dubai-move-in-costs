@@ -1,5 +1,12 @@
 # Changes
 
+## 1.0.2 (2026-12-23)
+
+- The calculator page has a note on checking the rent before the move-in estimate, in English and Arabic.
+- Editions on other platforms: the DOI on the cards, the update frequency, file descriptions, and an Arabic summary
+  that reads on Kaggle.
+- No change in the records or the code; the Python and JavaScript packages stay at 1.0.1.
+
 ## 1.0.1 (2026-12-17)
 
 - First release archived on Zenodo, with a DOI. No change in the data.
