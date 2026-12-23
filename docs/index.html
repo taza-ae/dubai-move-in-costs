@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dubai move-in costs calculator · Taza</title>
 <meta name="description" content="What a tenant pays before getting the keys to a rented home in Dubai: rent paid ahead, money that comes back, money that is gone. Each figure with its official source. By Taza, taza.ae.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://taza-ae.github.io/dubai-move-in-costs/">
 <style>
 :root{--ink:#0f2742;--sub:#4a6178;--bg:#f6f8fa;--card:#fff;--line:#dbe3ea;--rent:#2f6db5;--back:#1f9e86;--gone:#d0643b;--accent:#0b4a68;--chip:#e9f4f1}
@@ -32,6 +33,14 @@ table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:.6rem}td,t
 ol.check{padding-inline-start:1.2rem}ol.check li{margin:.45rem 0}ol.check ul{margin:.2rem 0;padding-inline-start:1rem;color:var(--sub)}
 footer{margin-top:24px;color:var(--sub);font-size:.88rem}footer a{color:var(--accent)}
 @media print{header nav,.inputs,.noprint{display:none!important}.grid{display:block}.card{border:0;padding:0}body{background:#fff;color:#000}}
+
+.map-note{margin:24px 0 18px;border-inline-start:4px solid #36ae99;border-radius:10px;background:rgba(74,173,154,.10);padding:16px 20px;line-height:1.55;font-size:16px;text-align:start;overflow-wrap:anywhere}
+.map-note h2{color:inherit;font-size:1.13em;line-height:1.3;letter-spacing:-.02em;margin:0 0 7px}
+.map-note p{margin:0;color:inherit;font-size:inherit}
+.map-note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.map-note a:hover{text-decoration-thickness:2px}
+html[lang=ar] .map-note [lang=en],html:not([lang=ar]) .map-note [lang=ar]{display:none}
+@media print{.map-note{display:none}}
 </style>
 </head>
 <body>
@@ -71,6 +80,10 @@ footer{margin-top:24px;color:var(--sub);font-size:.88rem}footer a{color:var(--ac
   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0;font-size:1.2rem" data-t="cl">Checklist, step by step</h2><button class="btn noprint" type="button" id="print" data-t="print">Print the checklist</button></div>
   <ol class="check" id="check"></ol>
 </section>
+<aside class="map-note">
+<h2><span lang="en">How I check the rent before I budget</span><span lang="ar">كيف أراجع الإيجار قبل حساب الميزانية</span></h2>
+<p><span lang="en">I start with </span><span lang="ar">أبدأ بمراجعة </span><a href="https://taza.ae/dubai/dubai-marina/"><span lang="en">registered rents in Dubai Marina</span><span lang="ar">الإيجارات المسجلة في دبي مارينا</span></a><span lang="en"> and look for a flat of similar size. Then I enter the rent on the offer and the number of cheques here. I keep </span><span lang="ar"> وأبحث عن شقة بمساحة مماثلة. ثم أدخل الإيجار المعروض وعدد الشيكات هنا. وأفصل بين </span><a href="https://taza.ae/data-sources/"><span lang="en">the source of the rent figures</span><span lang="ar">مصدر بيانات الإيجارات</span></a><span lang="en"> separate from the fees on my checklist.</span><span lang="ar"> والرسوم في قائمة الانتقال.</span></p>
+</aside>
 <footer>
   <p data-t="disc">Information from public sources, not legal or financial advice. The authority's own page and your contract prevail. Deposit and commission are customs and can be negotiated.</p>
   <p>Source: <a href="https://taza.ae/">Taza (https://taza.ae)</a>, <a href="https://github.com/taza-ae/dubai-move-in-costs">dubai-move-in-costs</a> · <a href="https://github.com/taza-ae/dubai-move-in-costs/blob/main/SOURCES.md" data-t="src">All sources</a> · <a href="https://github.com/taza-ae/dubai-rent-cheques" data-t="cheq">Cheque schedules</a></p>
