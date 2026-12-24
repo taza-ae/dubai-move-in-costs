@@ -1,5 +1,16 @@
 # Changes
 
+## 1.0.3 (2026-12-24)
+
+No record and no figure changed.
+
+- The sources are now checked by a scheduled job once a month, as the README says. It opens every official page a script
+  can read, reports the ones that moved or lost a figure we rely on, and writes the day and the outcome to
+  `last_check.json`. DEWA's two pages refuse scripts and are read by a person; the job says when it is time.
+- The Python and JavaScript packages carry the number of the release again. Their code did not change.
+- Hugging Face and Kaggle cards: the text of 23 December, with the archive on Zenodo linked.
+- Checks of the links and of the release number on every push.
+
 ## 1.0.2 (2026-12-23)
 
 - The calculator page has a note on checking the rent before the move-in estimate, in English and Arabic.

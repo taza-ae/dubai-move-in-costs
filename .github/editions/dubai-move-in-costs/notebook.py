@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 pd.set_option("display.max_colwidth", 80)
-RELEASE = "v1.0.0"
+RELEASE = "v1.0.3"
 RAW = f"https://raw.githubusercontent.com/taza-ae/dubai-move-in-costs/{RELEASE}"
 
 
