@@ -1,10 +1,13 @@
 # Monthly check
 
-Once a month, and whenever someone reports a change:
+On the 6th of every month `.github/workflows/check-sources.yml` does step 1 by itself, writes the day and the outcome to
+`last_check.json` and opens an issue with the pages that wait for a person. The rest is by hand, also whenever someone
+reports a change:
 
 1. `python3 tools/check_sources.py`. It fetches every source that allows scripts and looks for the phrases in
-   `records/sources.json`. `CHANGED` means a phrase is gone: open the page and read the figure again.
-2. DEWA's pages refuse scripts. Open these two in a browser and look for the phrases the script prints after `MANUAL`:
+   `records/sources.json`. `CHECK` means a phrase is gone or the page did not answer: open it and read the figure again.
+2. DEWA's pages refuse scripts. Open these two in a browser and look for the phrases in their `check` lists in
+   `records/sources.json`, then set their `checked` date:
    - https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in (tab "Service Fees")
    - https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-out (tab "Service Fees")
 3. If a figure changed: close the old record with `effective_to`, add a new record with the new value and

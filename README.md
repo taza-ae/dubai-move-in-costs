@@ -81,7 +81,8 @@ permit. It prints the checklist in English or Arabic.
   English and Arabic, each linked to the payments made at that step and to its source.
 - [`records/sources.json`](records/sources.json) and [`SOURCES.md`](SOURCES.md): 14 sources, 12 of them laws or
   official pages and 2 dated press articles used only for the deposit and commission customs, each with the date we
-  read it, the phrases our monthly check looks for, and an archived copy where one shows the same figures.
+  read it, the phrases our monthly check looks for, and an archived copy where one shows the same figures. The day and
+  outcome of the last check are in [`last_check.json`](last_check.json).
 - [`python/`](python/) and [`js/`](js/): `move_in_costs`, `checklist`, `rdc_claim_fee`, `record`. No dependencies.
 - [`tests/vectors.json`](tests/vectors.json): 9 cases and 5 claim fees that both libraries must match to the fils;
   three of them were worked out by hand first.
@@ -266,7 +267,7 @@ On taza.ae: [rents and prices of each building](https://taza.ae/?utm_source=gith
   author  = {{Taza}},
   title   = {Dubai move-in costs: what a tenant pays before the keys, with official sources},
   year    = {2026},
-  version = {1.0.2},
+  version = {1.0.3},
   url     = {https://github.com/taza-ae/dubai-move-in-costs},
   doi     = {10.5281/zenodo.25564692},
   note    = {Source: Taza (https://taza.ae), dubai-move-in-costs}
