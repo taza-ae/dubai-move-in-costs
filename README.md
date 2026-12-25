@@ -34,8 +34,7 @@ read leave out:
 4. **Year two.** With the same rent, the extra on top of rent falls from 10.64% in year one to 5.21% in year two:
    no commission, no new deposits, only the Ejari renewal and the housing fee.
 
-Written by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme). Taza is a Dubai company that makes a free map of Dubai homes and publishes open
-data and tools about the city. Taza also helps people let and manage homes in Dubai; this repository treats tenants,
+Written by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. Taza also helps people let and manage homes in Dubai; this repository treats tenants,
 landlords and brokers the same way and recommends none of them.
 
 *This is information from public sources, not legal or financial advice. The authority's own page, the Arabic text of
@@ -238,6 +237,12 @@ DEWA sends its final bill within 24 working hours of disconnection and a clearan
 
 **What does the second year cost?** With the same rent, the Ejari renewal and the housing fee: 5.21% of the rent in
 example A, against 10.64% in the first year.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-move-in-costs&utm_content=about)**
 
 ## More open data from Taza
 
