@@ -23,6 +23,6 @@ This is information from public sources, not legal or financial advice; the auth
 
 ## Optional
 
-- [Taza](https://taza.ae/): a free map of Dubai homes with prices and rents for each building
+- [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat
 - [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules), [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs), [dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques)
 - [All open data and tools from Taza](https://taza.ae/open-data/)
